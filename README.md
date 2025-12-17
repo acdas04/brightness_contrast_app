@@ -1,6 +1,6 @@
 # Brightness & Contrast Adjuster
 
-A Python GUI application to adjust brightness and contrast of images using OpenCV and Tkinter. Built as part of CSE 4106 - Computer Vision course project.
+A Python GUI application to adjust brightness and contrast of images using OpenCV and Tkinter. 
 
 ![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.5+-green.svg)
